@@ -44,3 +44,6 @@ All rights in the song and recording belong to their owners. It is not covered b
 CODE
 three.js, https://threejs.org (MIT)
 meshoptimizer, https://github.com/zeux/meshoptimizer (MIT)
+
+PRIVACY
+Visits are counted with Cloudflare Web Analytics, without cookies. It records things like country, browser and loading time, not who you are. Your messages, wishes and songs never leave your device.
