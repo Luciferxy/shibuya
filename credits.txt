@@ -39,7 +39,8 @@ Made in the browser as you listen. The music-box tune by the tree was written fo
 
 MUSIC
 "Suzume" (RADWIMPS), 30-second excerpt with the fireworks, and the background piano taken from it. Used with permission, according to the site's owner.
-All rights in the song and recording belong to their owners. It is not covered by any licence on this page and may not be reused.
+"Kamado Tanjiro no Uta" (Go Shiina featuring Nami Nakagawa), with two short versions cut for the fireworks and a background piano and flute loop taken from it. Used with permission, according to the site's owner.
+All rights in the songs and recordings belong to their owners. They are not covered by any licence on this page and may not be reused.
 
 CODE
 three.js, https://threejs.org (MIT)
