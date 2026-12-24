@@ -11,11 +11,11 @@
     // Counts visits with Cloudflare Web Analytics: no cookies, nothing that says who anyone is. Only on the two public addresses, and only once the page itself is in.
     { const t = {"shibuya.at-christmas.workers.dev": "eca8d1fc53564d23826be1442d1e5af6", "luciferxy.github.io": "7e71460231b74b39a5717d6b76bb46c4"}[location.hostname]; if (t) addEventListener('load', () => { const s = document.createElement('script'); s.defer = true; s.src = 'https://static.cloudflareinsights.com/beacon.min.js'; s.dataset.cfBeacon = JSON.stringify({ token: t }); document.head.append(s); }); }
   </script>
-  <script type="module" crossorigin src="./assets/index-DE58xEOd.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/three.core-C-YEkdIy.js">
-  <link rel="modulepreload" crossorigin href="./assets/gl-Kc2AwOkv.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-C0b6caoP.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-DTSuB3BR.css">
+  <script type="module" crossorigin src="./assets/index-Bupx38An.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three.core-BqTNDGUf.js">
+  <link rel="modulepreload" crossorigin href="./assets/gl-C09MM9yd.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-CHzVcu7t.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-L2ScjNxg.css">
 </head>
 <body>
   <canvas id="view" tabindex="0" aria-label="3D view of Shibuya at night. Use W A S D to walk and the trackpad or mouse to look around."></canvas>
@@ -48,6 +48,9 @@
   <dialog id="d-go"><form method="dialog"><h2>Where to?</h2><div id="places"></div><menu><button type="button" data-close>Close</button></menu></form></dialog>
   <dialog id="d-song"><form method="dialog"><h2>Songs from the big screens</h2><div id="songs"></div>
     <p class="fine">Your own song stays on this device. Nothing is uploaded.</p><input id="own" type="file" accept="audio/*,.mp3,.m4a,.aac,.wav,.ogg,.flac" hidden aria-label="Choose a song"><menu><button type="button" data-close>Close</button></menu></form></dialog>
+  <dialog id="d-ramen"><form method="dialog"><h2>Tsukito. Choose your bowl</h2><div id="ramens"></div><menu><button type="button" data-close>Not now</button></menu></form></dialog>
+  <dialog id="d-can"><form method="dialog"><h2>Hot drinks</h2><div id="cans"></div><menu><button type="button" data-close>Not now</button></menu></form></dialog>
+  <dialog id="d-read" aria-label="Comic"><form method="dialog"><img id="page" alt=""><menu><button type="button" id="back" aria-label="Previous page">←</button><span id="page-n"></span><button type="button" id="next" aria-label="Next page">→</button><button type="button" data-close>Put it back</button></menu></form></dialog>
   <dialog id="d-luck"><form method="dialog"><p id="luck-k" lang="ja"></p><h2 id="luck-t"></h2><p id="luck-p"></p><menu><button class="go">Keep it</button></menu></form></dialog>
   <dialog id="d-shot"><form method="dialog"><img id="shot" alt="Your photo of Shibuya"><menu><button type="button" data-close>Close</button><a id="save" class="go" download="shibuya.jpg">Save photo</a></menu></form></dialog>
 </body>
