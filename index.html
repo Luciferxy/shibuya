@@ -11,11 +11,11 @@
     // Counts visits with Cloudflare Web Analytics: no cookies, nothing that says who anyone is. Only on the two public addresses, and only once the page itself is in.
     { const t = {"shibuya.at-christmas.workers.dev": "eca8d1fc53564d23826be1442d1e5af6", "luciferxy.github.io": "7e71460231b74b39a5717d6b76bb46c4"}[location.hostname]; if (t) addEventListener('load', () => { const s = document.createElement('script'); s.defer = true; s.src = 'https://static.cloudflareinsights.com/beacon.min.js'; s.dataset.cfBeacon = JSON.stringify({ token: t }); document.head.append(s); }); }
   </script>
-  <script type="module" crossorigin src="./assets/index-BMQTWp0H.js"></script>
+  <script type="module" crossorigin src="./assets/index-CA0ikuE2.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/three.core-BqTNDGUf.js">
-  <link rel="modulepreload" crossorigin href="./assets/gl-BBg_o8Y8.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-RUOtQMLr.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-DTSZc5mg.css">
+  <link rel="modulepreload" crossorigin href="./assets/gl-BKfDYoO1.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-DS-BAp6p.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-CPmtuk_w.css">
 </head>
 <body>
   <canvas id="view" tabindex="0" aria-label="3D view of Shibuya at night. Use W A S D to walk and the trackpad or mouse to look around."></canvas>
@@ -52,6 +52,7 @@
   <dialog id="d-fire"><form method="dialog"><h2>Fireworks to which song?</h2><div id="shows"></div><menu><button type="button" data-close>Not now</button></menu></form></dialog>
   <dialog id="d-ramen"><form method="dialog"><h2>Tsukito. Choose your bowl</h2><div id="ramens"></div><menu><button type="button" data-close>Not now</button></menu></form></dialog>
   <dialog id="d-cafe"><form method="dialog"><h2>Koguma Coffee. What would you like?</h2><div id="brews"></div><menu><button type="button" data-close>Not now</button></menu></form></dialog>
+  <dialog id="d-mart"><form method="dialog"><h2 id="mart-t">Yoru Mart</h2><div id="goods"></div><menu><button type="button" data-close>Not now</button><button type="button" id="plain" class="go" hidden></button></menu></form></dialog>
   <dialog id="d-can"><form method="dialog"><h2>Hot drinks</h2><div id="cans"></div><menu><button type="button" data-close>Not now</button></menu></form></dialog>
   <dialog id="d-read" aria-label="Comic"><form method="dialog"><img id="page" alt=""><menu><button type="button" id="back" aria-label="Previous page">←</button><span id="page-n"></span><button type="button" id="next" aria-label="Next page">→</button><button type="button" data-close>Put it back</button></menu></form></dialog>
   <dialog id="d-luck"><form method="dialog"><p id="luck-k" lang="ja"></p><h2 id="luck-t"></h2><p id="luck-p"></p><menu><button class="go">Keep it</button></menu></form></dialog>
